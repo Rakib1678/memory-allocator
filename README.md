@@ -75,7 +75,7 @@ sudo apt update && sudo apt install build-essential -y
 
 ### 3. Clone this repository
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Rakib1678/memory-allocator.git
 cd <repo-folder>/src
 ```
 
@@ -119,6 +119,10 @@ Interestingly, best-fit performed *worse* on this workload — it took ~73% long
 (due to scanning the entire free list every time) and wasted more memory overall
 (due to leaving many small, hard-to-reuse fragments behind). Full analysis is in
 the technical report.
+
+## GitHub Repository
+
+Full source code, README, setup instructions, and screenshots: [https://github.com/Rakib1678/memory-allocator](https://github.com/Rakib1678/memory-allocator)
 
 ## Video Demonstration
 
