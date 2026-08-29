@@ -1,0 +1,11 @@
+# Compiled binaries
+test_sbrk
+allocator
+benchmark
+thread_test
+*.o
+*.out
+
+# OS/editor junk
+.DS_Store
+*.swp
